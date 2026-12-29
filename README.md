@@ -1,4 +1,21 @@
-# Вкус праздника
+<h1 align="center">🎄 Вкус праздника</h1>
+
+<p align="center">
+  Интерактивное новогоднее меню из 24 рецептов
+</p>
+
+<p align="center">
+  <a href="https://vkus-prazdnika.vercel.app/">
+    <img src="https://img.shields.io/badge/Открыть_сайт-FFD580?style=for-the-badge&logo=vercel&logoColor=black" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react" />
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel" />
+</p>
 
 Новогоднее меню из 24 рецептов. Выберите блюдо, укажите число гостей и готовьте по шагам. Для каждого рецепта в печенье спрятано своё предсказание.
 
