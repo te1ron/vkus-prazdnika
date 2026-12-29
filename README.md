@@ -16,7 +16,9 @@
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel" />
 </p>
-
+<p align="center">
+  <img src="./preview.png" width="100%" alt="Вкус праздника" />
+</p>
 Новогоднее меню из 24 рецептов. Выберите блюдо, укажите число гостей и готовьте по шагам. Для каждого рецепта в печенье спрятано своё предсказание.
 
 ## Что умеет сайт
